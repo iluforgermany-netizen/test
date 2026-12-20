@@ -1,0 +1,1 @@
+print("\n đụ con đĩ mẹ cái lồng má mày \n")
